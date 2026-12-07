@@ -34,3 +34,6 @@ build/
 
 ### Settings ###
 src/main/resources/application.yaml
+
+### Credentials ###
+.env
